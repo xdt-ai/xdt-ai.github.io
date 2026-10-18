@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xavier Mareca — Data & AI Consultant</title>
-  <meta name="description" content="Xavier Mareca — Data & AI Consultant. Power BI, CrewAI, LangChain, PySpark, Anthropic Claude." />
+  <meta name="description" content="Xavier Mareca — Data & AI Consultant. Microsoft Fabric, Power BI, PySpark, RAG and AI agents. Spanish, French, English, German." />
   <meta property="og:title" content="Xavier Mareca — Data & AI Consultant" />
   <meta property="og:description" content="Practical data and AI systems, without the hype." />
   <meta property="og:url" content="https://xavierdatatech.com" />
@@ -18,7 +18,7 @@
     "description": "Practical data and AI systems for European companies",
     "url": "https://xavierdatatech.com",
     "areaServed": "EU",
-    "knowsAbout": ["Power BI", "LangChain", "CrewAI", "PySpark", "Anthropic Claude", "AWS", "Azure"]
+    "knowsAbout": ["Microsoft Fabric", "Power BI", "PySpark", "Databricks", "LangChain", "CrewAI", "RAG", "AWS", "Azure"]
   }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -152,6 +152,7 @@
     .btn-primary:hover { background: var(--accent-petroleum-light); color: var(--text-primary); border-color: var(--accent-petroleum-light); }
     .btn-ghost { background: transparent; color: var(--text-secondary); border-color: var(--border-hover); }
     .btn-ghost:hover { border-color: var(--accent-border); color: var(--accent); }
+    .hero-actions .btn { justify-content: center; }
     .btn-cta { display: flex; width: 100%; max-width: 420px; justify-content: center; margin-bottom: 0.75rem; }
     .btn svg { width: 13px; height: 13px; }
     .metrics-grid {
@@ -243,7 +244,6 @@
       background: var(--bg); border: 2px solid var(--accent-petroleum-light); z-index: 1;
     }
     .focus-item.active::before { background: var(--accent-petroleum-light); }
-    .focus-item.completed::before { border-color: var(--accent-green); background: var(--accent-green); }
     .focus-content { flex: 1; min-width: 0; }
     .focus-title { font-family: var(--mono); font-size: 15px; font-weight: 700; color: var(--text-primary); margin-bottom: 0.2rem; }
     .focus-text { font-size: 14px; color: var(--text-secondary); }
@@ -252,7 +252,6 @@
       color: var(--accent); background: var(--accent-dim); border: 1px solid var(--accent-border);
       padding: 0.1rem 0.45rem; border-radius: 3px; white-space: nowrap; flex-shrink: 0; align-self: center;
     }
-    .focus-badge.completed { color: var(--accent-green); background: var(--accent-green-dim); border-color: var(--accent-green-border); }
     .focus-badge.researching { color: var(--accent-bi-color); background: var(--accent-bi-dim); border-color: var(--accent-bi-border); }
     .projects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0; }
     .project-card {
@@ -271,9 +270,6 @@
     .project-body { padding: 1.35rem 1.5rem; flex: 1; display: flex; flex-direction: column; gap: 0.7rem; }
     .project-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem; }
     .project-title { font-family: var(--mono); font-size: 15px; font-weight: 700; color: var(--text-primary); line-height: 1.35; }
-    .project-badge { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 3px; white-space: nowrap; flex-shrink: 0; }
-    .badge-live { color: var(--accent-green); background: var(--accent-green-dim); border: 1px solid var(--accent-green-border); }
-    .badge-done { color: var(--accent-green); background: var(--accent-green-dim); border: 1px solid var(--accent-green-border); }
     .project-desc { font-size: 14px; color: var(--text-secondary); line-height: 1.7; flex: 1; }
     .project-meta { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: auto; padding-top: 0.7rem; border-top: 1px solid var(--border); }
     .stack-tag { font-family: var(--mono); font-size: 14px; color: var(--text-muted); background: var(--bg); border: 1px solid var(--border); border-radius: 3px; padding: 0.3rem 0.7rem; }
@@ -413,14 +409,14 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
     </a>
     <div class="hero-actions">
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/xavier-mareca-247344148/?locale=en" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-        LinkedIn
-      </a>
       <button class="btn btn-ghost" onclick="copyEmail(this)">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
         E-mail
       </button>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/xavier-mareca-247344148/?locale=en" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
     </div>
     <div class="metrics-grid reveal">
       <div class="metric-card"><div class="metric-value" >8+</div><div class="metric-label">Years in BI</div></div>
@@ -476,29 +472,22 @@
     <div class="focus-timeline reveal reveal-delay-1">
       <div class="focus-item active">
         <div class="focus-content">
-          <div class="focus-title">Machine Learning on AWS</div>
-          <div class="focus-text">SageMaker, MLOps, Bedrock</div>
-        </div>
-        <span class="focus-badge">In Progress</span>
-      </div>
-      <div class="focus-item active">
-        <div class="focus-content">
-          <div class="focus-title">Data Engineering on AWS</div>
-          <div class="focus-text">S3, Glue, Athena, Redshift</div>
-        </div>
-        <span class="focus-badge">In Progress</span>
-      </div>
-      <div class="focus-item active">
-        <div class="focus-content">
           <div class="focus-title">Microsoft Fabric</div>
           <div class="focus-text">Lakehouse, pipelines, Spark notebooks</div>
         </div>
         <span class="focus-badge">In Progress</span>
       </div>
-      <div class="focus-item">
+      <div class="focus-item active">
+        <div class="focus-content">
+          <div class="focus-title">AWS &middot; ML &amp; Data Engineering</div>
+          <div class="focus-text">SageMaker, Bedrock, Glue, Athena, Redshift</div>
+        </div>
+        <span class="focus-badge">In Progress</span>
+      </div>
+      <div class="focus-item ">
         <div class="focus-content">
           <div class="focus-title">Multi-Agent Systems</div>
-          <div class="focus-text">CrewAI and LangGraph for complex AI workflows</div>
+          <div class="focus-text">CrewAI, LangGraph</div>
         </div>
         <span class="focus-badge researching">Researching</span>
       </div>
@@ -539,7 +528,7 @@
           <a class="project-github" href="https://github.com/xdt-ai/hr-rag-assistant" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>xdt-ai/hr-rag-assistant</a>
         </div>
       </div>
-      <div class="project-card card-bi reveal reveal-delay-2" data-cat="bi">
+      <div class="project-card card-bi reveal reveal-delay-2" data-cat="bi data">
         <div class="project-body">
           <div class="project-top"><p class="project-title">Sales Analytics Pipeline</p></div>
           <p class="project-desc">Multi-source ingestion (ERP, CRM, FX API) through a medallion lakehouse to a Kimball star schema and Power BI dashboards. Dirty records quarantined, not silently dropped.</p>
@@ -551,7 +540,7 @@
           <a class="project-github" href="https://github.com/xdt-ai/sales-analytics-pipeline" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>xdt-ai/sales-analytics-pipeline</a>
         </div>
       </div>
-      <div class="project-card card-data reveal reveal-delay-1" data-cat="data">
+      <div class="project-card card-ai reveal reveal-delay-1" data-cat="ai cloud">
         <div class="project-body">
           <div class="project-top"><p class="project-title">Document Intelligence</p></div>
           <p class="project-desc">AWS Textract handles OCR and layout extraction; Claude structures and validates the output. Configurable extraction schemas per document type, with per-field confidence scores.</p>
@@ -563,7 +552,7 @@
           <a class="project-github" href="https://github.com/xdt-ai/document-intelligence" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>xdt-ai/document-intelligence</a>
         </div>
       </div>
-      <div class="project-card card-cloud reveal reveal-delay-2" data-cat="cloud">
+      <div class="project-card card-cloud reveal reveal-delay-2" data-cat="cloud data">
         <div class="project-body">
           <div class="project-top"><p class="project-title">AWS Data Platform</p></div>
           <p class="project-desc">End-to-end lakehouse: raw data lands in S3, PySpark jobs on Glue and EMR transform it into Parquet across zones (raw → staged → curated), and curated marts load into Redshift for BI.</p>
@@ -574,33 +563,6 @@
           <div class="project-details"><div class="project-details-inner">• S3 raw → staged (Parquet, partitioned by ds) → curated<br>• Athena for ad-hoc SQL · Redshift as serving layer for BI<br>• IaC with Terraform, isolated dev/staging/prod environments</div></div>
           <a class="project-github" href="https://github.com/xdt-ai/aws-data-platform" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>xdt-ai/aws-data-platform</a>
           <a class="project-github" href="https://github.com/xdt-ai/aws-sagemaker-hpo-lab4" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>xdt-ai/aws-sagemaker-hpo-lab4 — SageMaker HPO (XGBoost)</a>
-        </div>
-      </div>
-      <div class="project-card card-ai reveal" data-cat="ai" data-hidden-default="true" style="display:none;">
-        <div class="project-body">
-          <div class="project-top"><p class="project-title">Enterprise Chatbot Platform</p><span class="project-badge badge-done">DONE</span></div>
-          <p class="project-desc">Multi-tenant conversational AI platform with role-based access control.</p>
-          <div class="project-meta"><span class="stack-tag">LangChain</span><span class="stack-tag">FastAPI</span><span class="stack-tag">Claude</span><span class="stack-tag">PostgreSQL</span></div>
-          <span class="project-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Multi-tenant</span>
-          <div class="project-details"><div class="project-details-inner">• Role-based access control per tenant<br>• pgvector for semantic search</div></div>
-        </div>
-      </div>
-      <div class="project-card card-bi reveal" data-cat="bi" data-hidden-default="true" style="display:none;">
-        <div class="project-body">
-          <div class="project-top"><p class="project-title">Fabric Data Lakehouse</p><span class="project-badge badge-done">DONE</span></div>
-          <p class="project-desc">Microsoft Fabric lakehouse with incremental refresh and Unity Catalog governance.</p>
-          <div class="project-meta"><span class="stack-tag">Fabric</span><span class="stack-tag">Delta Lake</span><span class="stack-tag">Unity Catalog</span></div>
-          <span class="project-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Governance</span>
-          <div class="project-details"><div class="project-details-inner">• Unity Catalog governance policies<br>• Incremental refresh via Fabric notebooks</div></div>
-        </div>
-      </div>
-      <div class="project-card card-data" data-cat="data" data-hidden-default="true" style="display:none;">
-        <div class="project-body">
-          <div class="project-top"><p class="project-title">Real-Time Stream Processing</p><span class="project-badge badge-live">LIVE</span></div>
-          <p class="project-desc">Kafka + Spark Streaming for real-time event processing at scale.</p>
-          <div class="project-meta"><span class="stack-tag">Kafka</span><span class="stack-tag">Spark Streaming</span><span class="stack-tag">Python</span></div>
-          <span class="project-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Real-time</span>
-          <div class="project-details"><div class="project-details-inner">• Sub-second latency at scale<br>• Integrated with downstream Power BI dashboards</div></div>
         </div>
       </div>
     </div>
@@ -698,11 +660,7 @@ function filterProjects(cat, btn) {
   document.querySelectorAll('.filter-tab').forEach(t => { t.classList.remove('active'); t.setAttribute('aria-pressed','false'); });
   btn.classList.add('active'); btn.setAttribute('aria-pressed','true');
   document.querySelectorAll('.project-card').forEach(card => {
-    if (cat === 'all') {
-      card.style.display = card.dataset.hiddenDefault ? 'none' : '';
-    } else {
-      card.style.display = card.dataset.cat === cat ? '' : 'none';
-    }
+    card.style.display = (cat === 'all' || card.dataset.cat.split(' ').includes(cat)) ? '' : 'none';
   });
 }
 const btt = document.getElementById('backToTop');
