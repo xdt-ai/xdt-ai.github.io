@@ -223,9 +223,17 @@
     .about-area-title { font-family: var(--mono); font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.5rem; }
     .about-area-text { font-size: 16px; color: var(--text-secondary); line-height: 1.7; }
     .about-area-text span { color: var(--text-primary); }
-    .about-footer { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: 16px; color: var(--text-secondary); line-height: 1.7; }
-    .about-footer a { color: var(--accent); text-decoration: none; }
-    .about-footer a:hover { text-decoration: underline; }
+    .lang-block { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border); }
+    .lang-head { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 0.25rem 1rem; margin-bottom: 0.85rem; }
+    .lang-title { font-family: var(--mono); font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+    .lang-sub { font-size: 14px; color: var(--text-muted); }
+    .lang-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
+    .lang-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 0.9rem 1rem; transition: border-color 0.18s, background 0.18s; }
+    .lang-card:hover { border-color: var(--border-hover); background: var(--bg-card-hover); }
+    .lang-top { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0; }
+    .lang-name { font-family: var(--mono); font-size: 14px; font-weight: 700; color: var(--text-primary); }
+    .lang-level { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); background: var(--accent-dim); border: 1px solid var(--accent-border); border-radius: 3px; padding: 0.05rem 0.4rem; white-space: nowrap; }
+    .lang-note { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
     .focus-timeline { position: relative; margin-top: 1.25rem; padding-left: 2rem; }
     .focus-timeline::before {
       content: ''; position: absolute; left: 5px; top: 8px; bottom: 8px;
@@ -363,6 +371,7 @@
       .about-areas { grid-template-columns: 1fr; gap: 0.6rem; }
       .about-area { padding: 1.1rem; }
       .about-area-text { font-size: 15px; }
+      .lang-grid { grid-template-columns: 1fr 1fr; }
       .focus-timeline { padding-left: 1.5rem; }
       .focus-item { padding: 0.85rem 1rem; }
       .focus-title { font-size: 15px; white-space: normal; overflow: visible; text-overflow: clip; }
@@ -461,9 +470,17 @@
         <div class="about-area-text"><span>Advanced DAX</span>, semantic models, high-performance Power BI analytics.</div>
       </div>
     </div>
-    <div class="about-footer reveal reveal-delay-3">
-      Spanish &middot; French &middot; English &middot; German &middot;
-      <a href="https://www.linkedin.com/in/xavier-mareca-247344148/?locale=en" target="_blank" rel="noopener">LinkedIn</a>
+    <div class="lang-block reveal reveal-delay-3">
+      <div class="lang-head">
+        <span class="lang-title">Languages &amp; cultural immersion</span>
+        <span class="lang-sub">Switzerland &middot; Ireland &middot; Germany</span>
+      </div>
+      <div class="lang-grid">
+        <div class="lang-card"><div class="lang-top"><span class="lang-name">Español</span><span class="lang-level">Native</span></div></div>
+        <div class="lang-card"><div class="lang-top"><span class="lang-name">Français</span><span class="lang-level">Native</span></div></div>
+        <div class="lang-card"><div class="lang-top"><span class="lang-name">English</span><span class="lang-level">C1</span></div></div>
+        <div class="lang-card"><div class="lang-top"><span class="lang-name">Deutsch</span><span class="lang-level">B2</span></div></div>
+      </div>
     </div>
   </section>
   <section id="focus">
