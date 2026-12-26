@@ -582,9 +582,9 @@ rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
 
       <article class="card spot project reveal d1" data-cat="ai" style="--pc: var(--blue)">
         <div class="project-top"><h3>AI-Powered BI Assistant</h3></div>
-        <p>Natural language querying over structured data, built as a RAG pipeline.</p>
+        <p>Natural language querying over structured data. A RAG pipeline retrieves the relevant slice of the schema, Claude writes the SQL, and a read-only guard vets it before it runs.</p>
         <p class="usecase"><b>Use case</b>For business users who need answers from a database without writing SQL.</p>
-        <ul><li class="metric"><b>165 tests</b> (86 integration), all passing</li><li>Handles complex JOINs and aggregations</li><li>CI/CD with GitHub Actions</li><li>Read-only SQL guard, row cap and one self-repair retry when a query fails</li></ul>
+        <ul><li class="metric"><b>165 tests</b> (86 integration), all passing</li><li>Join expansion pulls in foreign-key targets, so multi-table JOINs stay answerable</li><li>CI on GitHub Actions across Python 3.10, 3.11 and 3.12</li><li>Read-only SQL guard, row cap and one self-repair retry when a query fails</li></ul>
         <div class="tags"><span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">Claude</span><span class="tag">FastAPI</span><span class="tag">ChromaDB</span></div>
         <a class="gh" href="https://github.com/xdt-ai/bi-assistant" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="ico"><use href="#i-gh"/></svg>xdt-ai/bi-assistant<svg aria-hidden="true" focusable="false" class="ico ext"><use href="#i-ext"/></svg></a>
       </article>
