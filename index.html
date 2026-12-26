@@ -599,10 +599,10 @@ rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
 
       <article class="card spot project reveal d1" data-cat="ai" style="--pc: var(--blue)">
         <div class="project-top"><h3>HR RAG Assistant</h3></div>
-        <p>Multi-turn conversational assistant over HR policy documents, with session memory and automatic re-indexing when documents change.</p>
+        <p>Multi-turn conversational assistant over HR policy documents. Follow-up questions are rewritten into standalone ones before retrieval, and answers cite the source policy.</p>
         <p class="usecase"><b>Use case</b>For employees who need quick answers from HR policies, with the source policy cited.</p>
-        <ul><li class="metric"><b>27 tests</b> across API, indexing, sessions and config</li><li>Dockerized, with a GitHub Actions CI/CD pipeline</li><li>Re-embeds only the policy files that changed; answers cite their source policy</li></ul>
-        <div class="tags"><span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Claude</span><span class="tag">FastAPI</span><span class="tag">Docker</span></div>
+        <ul><li class="metric"><b>27 tests</b> across API, indexing, sessions and config, run without API keys</li><li>Re-embeds only the policy files that changed (SHA-256 manifest), not the whole corpus</li><li>Says so and points to HR when the excerpts do not answer the question</li><li>Dockerized; CI lints, tests on Python 3.10 to 3.12 and smoke-tests the image</li></ul>
+        <div class="tags"><span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Claude</span><span class="tag">Voyage AI</span><span class="tag">FastAPI</span><span class="tag">Docker</span></div>
         <a class="gh" href="https://github.com/xdt-ai/hr-rag-assistant" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="ico"><use href="#i-gh"/></svg>xdt-ai/hr-rag-assistant<svg aria-hidden="true" focusable="false" class="ico ext"><use href="#i-ext"/></svg></a>
       </article>
 
