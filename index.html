@@ -573,9 +573,9 @@ rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
 
       <article class="card spot project reveal" data-cat="bi data" style="--pc: var(--gold)">
         <div class="project-top"><h3>Sales Analytics Pipeline</h3></div>
-        <p>Multi-source ingestion (ERP, CRM, FX API) through a medallion lakehouse into Power BI dashboards. Dirty records are quarantined, not silently dropped.</p>
+        <p>Multi-source ingestion (ERP, CRM, catalog, FX API) through a medallion lakehouse into Power BI dashboards. Dirty records are quarantined, not silently dropped.</p>
         <p class="usecase"><b>Use case</b>For teams whose sales data sits in separate ERP, CRM and currency sources and needs one reliable reporting layer.</p>
-        <ul><li>Kimball star schema: fact_sales + 3 dimensions, FX-to-EUR conversion</li><li class="metric"><b>5 unit tests</b> on the cleaning rules, plus a CI smoke run on every push</li><li>Synthetic sample of 5,000 orders, 500 customers and 120 products; runs locally in minutes</li></ul>
+        <ul><li>Kimball star schema: fact_sales + 3 dimensions, FX-to-EUR conversion</li><li>Quarantines malformed dates, orphan customers and negative quantities; deduplicates CRM records</li><li class="metric"><b>5 unit tests</b> on the cleaning rules, plus a CI smoke run on every push</li><li>Synthetic sample of 5,000 orders, 500 customers and 120 products; runs locally in minutes</li></ul>
         <div class="tags"><span class="tag">PySpark</span><span class="tag">Delta Lake</span><span class="tag">Power BI</span><span class="tag">Azure</span><span class="tag">Databricks</span></div>
         <a class="gh" href="https://github.com/xdt-ai/sales-analytics-pipeline" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="ico"><use href="#i-gh"/></svg>xdt-ai/sales-analytics-pipeline<svg aria-hidden="true" focusable="false" class="ico ext"><use href="#i-ext"/></svg></a>
       </article>
