@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xavier Mareca — Data & AI Consultant</title>
   <meta name="description" content="Xavier Mareca — Data & AI Consultant. Lakehouse engineering on Microsoft Fabric, Databricks and AWS, Power BI, RAG and AI agents. Spanish, French, English, German." />
-  <meta name="theme-color" content="#07080B" />
+  <meta name="theme-color" content="#0B1218" />
   <meta property="og:title" content="Xavier Mareca — Data & AI Consultant" />
   <meta property="og:description" content="Practical data and AI systems, without the hype." />
   <link rel="canonical" href="https://xavierdatatech.com/" />
@@ -22,8 +22,9 @@
   <meta name="twitter:title" content="Xavier Mareca — Data & AI Consultant" />
   <meta name="twitter:description" content="Practical data and AI systems, without the hype." />
   <meta name="twitter:image" content="https://xavierdatatech.com/og.png" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4.8 -18.2 76 76'%3E%3Crect x='-4.8' y='-18.2' width='76' height='76' rx='14' fill='%2307080B'/%3E%3Ccircle cx='5' cy='32' r='3.4' fill='%23F3F5F7'/%3E%3Cpath d='M14 6 L42 34 M42 6 L14 34' stroke='%233EC9DC' stroke-width='8' fill='none'/%3E%3Cpath d='M54 35 L62 5' stroke='%23F3F5F7' stroke-width='5.5' fill='none'/%3E%3C/svg%3E" />
-  <link rel="apple-touch-icon" sizes="180x180" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='-11.8 -25.2 90 90'%3E%3Crect x='-11.8' y='-25.2' width='90' height='90' fill='%2307080B'/%3E%3Ccircle cx='5' cy='32' r='3.4' fill='%23F3F5F7'/%3E%3Cpath d='M14 6 L42 34 M42 6 L14 34' stroke='%233EC9DC' stroke-width='8' fill='none'/%3E%3Cpath d='M54 35 L62 5' stroke='%23F3F5F7' stroke-width='5.5' fill='none'/%3E%3C/svg%3E" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -75,7 +76,7 @@
       --silver: #C4C8D4;
       --text: #F3F5F7;
       --text-2: #C4C8D4;
-      --text-3: #8D93A0;
+      --text-3: #9CA2AF;
       --display: 'Space Grotesk', system-ui, sans-serif;
       --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
       --mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
@@ -127,6 +128,7 @@
 
     /* ---------- Nav ---------- */
     nav {
+      transition: transform .3s ease;
       position: fixed; top: 14px; left: 50%; transform: translateX(-50%); z-index: 200;
       width: min(940px, calc(100% - 24px));
       display: flex; align-items: center; justify-content: space-between; gap: 1rem;
@@ -161,6 +163,8 @@
     .btn-primary { background: linear-gradient(135deg, #3EC9DC, #5FA8E8); color: #04161A; border-color: transparent; font-weight: 700; }
     .btn-primary:hover { color: #04161A; background: linear-gradient(135deg, #5AD6E8, #7AB8F0); transform: translateY(-2px); box-shadow: 0 10px 34px rgba(62,201,220,.32); }
     .btn-email, .btn-handle { text-transform: none; letter-spacing: .02em; }
+    .btn-email [data-label] { overflow-wrap: anywhere; }
+    @media (max-width: 359px) { .btn-email { font-size: 12.5px; padding-left: .9rem; padding-right: .9rem; gap: .5rem; } }
     .btn svg { transition: transform .22s var(--ease); }
     .btn:hover .arrow { transform: translateX(3px); }
 
@@ -180,7 +184,7 @@
     .grad { background: linear-gradient(100deg, #4FDDB8 0%, #3EC9DC 38%, #6C9CF5 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; }
     .caret { display: inline-block; width: .055em; height: .74em; background: var(--accent); margin-left: .08em; vertical-align: -.04em; animation: blink 1.05s step-end infinite; }
     @keyframes blink { 50% { opacity: 0; } }
-    .hero-tag { font-family: var(--display); font-size: clamp(1.35rem, 2.6vw, 1.85rem); line-height: 1.25; letter-spacing: -.02em; color: var(--text-2); font-weight: 500; margin-bottom: 1.1rem; }
+    .hero-tag { font-family: var(--display); font-size: clamp(1.35rem, 2.6vw, 1.85rem); line-height: 1.25; letter-spacing: -.02em; color: var(--text-2); font-weight: 500; margin-bottom: 1.1rem; text-wrap: balance; }
     /* nowrap: safe for the current 3-word phrase; remove if the strong content grows */
     .hero-tag strong { color: var(--text); font-weight: 600; white-space: nowrap; }
     .hero-sub { color: var(--text-3); max-width: 520px; margin-bottom: 2rem; font-size: 16.5px; }
@@ -262,6 +266,7 @@
     .focus-top { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .6rem; }
     .focus-num { font-family: var(--mono); font-size: 12px; letter-spacing: .1em; color: var(--text-3); }
     .badge { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--mono); font-size: 11px; letter-spacing: .09em; text-transform: uppercase; color: var(--green); background: rgba(91,184,143,.1); border: 1px solid rgba(91,184,143,.3); padding: .22rem .6rem; border-radius: 999px; }
+    .badge-quiet { color: var(--text-2); background: rgba(255,255,255,.04); border-color: var(--line-strong); }
     .badge .live-dot { width: 6px; height: 6px; background: var(--green); } .badge .live-dot::after { background: var(--green); }
     .focus h3 { font-family: var(--display); font-size: 1.5rem; font-weight: 600; letter-spacing: -.02em; line-height: 1.15; }
     .focus p.focus-do { color: var(--text-2); font-size: 15.5px; line-height: 1.6; }
@@ -282,6 +287,11 @@
     .project > p { color: var(--text-2); font-size: 15.5px; line-height: 1.65; }
     .project ul { list-style: none; display: grid; gap: .35rem; padding-top: .85rem; border-top: 1px solid var(--line); }
     .project li { position: relative; padding-left: 1.2rem; font-size: 14.5px; color: var(--text-3); line-height: 1.55; }
+    nav.nav-hide { transform: translate(-50%, -150%); }
+    @media (prefers-reduced-motion: reduce) { nav { transition: none; } }
+    .project .usecase { font-size: 14.5px; color: var(--text-2); line-height: 1.55; }
+    .project .usecase b { font-family: var(--mono); font-size: 11px; letter-spacing: .09em; text-transform: uppercase; color: var(--pc); font-weight: 500; margin-right: .5rem; }
+    .project li.metric b { color: var(--text); font-weight: 600; }
     .project li::before { content: ''; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 2px; background: var(--pc); opacity: .85; }
     .tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: auto; }
     .tag { font-family: var(--mono); font-size: 12px; color: var(--text-2); background: rgba(255,255,255,.04); border: 1px solid var(--line); border-radius: 6px; padding: .22rem .6rem; }
@@ -346,6 +356,7 @@
       .nav-cta { display: none; }
       .nav-contact { display: inline-block; }
       nav { padding-right: .6rem; }
+      html { scroll-padding-top: 118px; }
       /* min-width:0 lets the flex item shrink so overflow-x can engage; the auto margin right-aligns the row without clipping the first link when it overflows */
       .nav-links { flex: 1 1 auto; min-width: 0; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; }
       .nav-links a:first-child { margin-left: auto; }
@@ -361,11 +372,17 @@
       nav { flex-wrap: wrap; justify-content: center; border-radius: 24px; padding: .5rem .6rem .45rem; row-gap: .1rem; }
       .nav-links { flex: 1 1 100%; flex-wrap: wrap; gap: .15rem 0; overflow: visible; justify-content: space-between; }
       .nav-links a:first-child { margin-left: 0; }
-      .nav-links a { font-size: 10.5px; padding: .45rem .5rem; letter-spacing: 0; }
+      .nav-links a { font-size: 10.5px; padding: .7rem .5rem; letter-spacing: 0; }
       .hero-actions .btn { flex: 1 1 100%; }
       .contact { padding: 3rem 1.25rem; border-radius: 22px; }
       .to-top { display: none; }
       .project, .focus { padding: 1.35rem; }
+      .focus { padding: 1.1rem 1.2rem; gap: .4rem; }
+      .focus-top { margin-bottom: .1rem; }
+      .focus h3 { font-size: 1.25rem; }
+      .focus-grid { gap: .6rem; }
+      .focus p.focus-tech { padding-top: .5rem; font-size: 11px; line-height: 1.5; }
+      .focus p.focus-do { font-size: 14.5px; line-height: 1.55; }
       .project-top { flex-direction: column; gap: .6rem; }
     }
     @media print {
@@ -423,7 +440,7 @@
       <div class="eyebrow-chip reveal"><span class="live-dot"></span>Data &amp; AI Consultant &middot; EU</div>
       <h1 class="reveal d1">Xavier<br><span class="grad">Mareca</span><span class="caret" aria-hidden="true"></span></h1>
       <p class="hero-tag reveal d2">Practical data and AI systems. <strong>Without the hype.</strong></p>
-      <p class="hero-sub reveal d2">Lakehouses, pipelines and RAG applications that hold up in production.</p>
+      <p class="hero-sub reveal d2">Pipelines that validate data, dashboards that explain it, AI assistants that answer from it. Four years building with AI.</p>
       <div class="hero-actions reveal d3">
         <a class="btn btn-primary" href="#projects">View projects <svg aria-hidden="true" focusable="false" class="ico arrow"><use href="#i-arrow"/></svg></a>
         <a class="btn" href="#contact">Get in touch</a>
@@ -435,10 +452,13 @@
         <div class="code-bar"><i></i><i></i><i></i><span class="code-name">silver/sales.py</span></div>
 <figure class="code-fig">
 <pre class="code" tabindex="0"><span class="c"># validate &rarr; quarantine &rarr; conform</span>
+<span class="c"># a NULL in any rule counts as failed</span>
 bronze = spark.read.<span class="f">table</span>(<span class="s">"bronze.sales"</span>)
 
-valid    = bronze.<span class="f">filter</span>(rules.passes)
-rejected = bronze.<span class="f">filter</span>(~rules.passes)
+ok       = F.<span class="f">coalesce</span>(rules.passes,
+                      F.<span class="f">lit</span>(False))
+valid    = bronze.<span class="f">filter</span>(ok)
+rejected = bronze.<span class="f">filter</span>(~ok)
 
 rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
         .<span class="f">saveAsTable</span>(<span class="s">"quarantine.sales"</span>)
@@ -477,8 +497,8 @@ rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
     <div class="eyebrow reveal">01 &mdash; Background</div>
     <div class="about-grid">
       <div>
-        <h2 class="reveal d1">9+ years reading data. <span class="dim dim-block">Now teaching machines to do it.</span></h2>
-        <p class="lead reveal d2">My foundations are relational databases and classic BI training. Power BI, DAX and semantic models followed, across finance, retail and logistics, and from there modern data engineering and cloud platforms. When LLMs became viable for production work, I moved into RAG pipelines, LangChain and multi-agent systems with CrewAI. The projects here sit where those worlds meet: pipelines that feed models, models that enhance dashboards, agents that automate the layer in between.</p>
+        <h2 class="reveal d1">9 years working with data. <span class="dim dim-block">Now focused on data and AI.</span></h2>
+        <p class="lead reveal d2">I started on a learning path in relational databases and BI tools. From there I moved into Power BI and DAX, then modern data engineering on cloud platforms, and today my focus is data and AI: RAG pipelines, LangChain and multi-agent systems with CrewAI. The projects here sit where those areas meet: pipelines that feed models, models that enhance dashboards, agents that automate the layer in between.</p>
       </div>
       <div class="about-side">
       <div class="card lang reveal d3">
@@ -511,25 +531,25 @@ rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
   <!-- ================= FOCUS ================= -->
   <section id="focus">
     <div class="eyebrow reveal">02 &mdash; Now</div>
-    <h2 class="reveal d1">Current focus</h2>
+    <h2 class="reveal d1">Where I&rsquo;m deepening my stack</h2>
     <div class="focus-grid">
       <div class="card spot focus reveal d1">
-        <div class="focus-top"><span class="focus-num">01</span><span class="badge"><span class="live-dot"></span>Building</span></div>
-        <h3>Microsoft Fabric</h3>
-        <p class="focus-do">Medallion lakehouses in OneLake, loaded by pipelines and Spark notebooks, served to Power BI.</p>
-        <p class="focus-tech">Lakehouse &middot; Pipelines &middot; Spark notebooks</p>
+        <div class="focus-top"><span class="focus-num">01</span><span class="badge">Hands-on</span></div>
+        <h3>Databricks</h3>
+        <p class="focus-do">Delta Lake and PySpark pipelines (see Sales Analytics), plus Unity Catalog and Workflows from Databricks Academy.</p>
+        <p class="focus-tech">Delta Lake &middot; Unity Catalog &middot; Workflows</p>
       </div>
       <div class="card spot focus reveal d2">
-        <div class="focus-top"><span class="focus-num">02</span><span class="badge"><span class="live-dot"></span>Building</span></div>
+        <div class="focus-top"><span class="focus-num">02</span><span class="badge badge-quiet">Certification track</span></div>
+        <h3>Microsoft Fabric</h3>
+        <p class="focus-do">The next step from my Power BI base: medallion lakehouses in OneLake, loaded by pipelines and Spark notebooks.</p>
+        <p class="focus-tech">Lakehouse &middot; Pipelines &middot; Spark notebooks</p>
+      </div>
+      <div class="card spot focus reveal d3">
+        <div class="focus-top"><span class="focus-num">03</span><span class="badge badge-quiet">Labs &amp; study</span></div>
         <h3>AWS &middot; ML &amp; Data Engineering</h3>
         <p class="focus-do">Data lakes on S3 queried with Athena, plus SageMaker model training and tuning.</p>
         <p class="focus-tech">SageMaker &middot; Bedrock &middot; Glue &middot; Athena &middot; Redshift</p>
-      </div>
-      <div class="card spot focus reveal d3">
-        <div class="focus-top"><span class="focus-num">03</span><span class="badge"><span class="live-dot"></span>Building</span></div>
-        <h3>Databricks</h3>
-        <p class="focus-do">Delta Lake pipelines with Unity Catalog governance, scheduled through Workflows.</p>
-        <p class="focus-tech">Unity Catalog &middot; Delta Lake &middot; Workflows</p>
       </div>
     </div>
   </section>
@@ -554,7 +574,8 @@ rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
       <article class="card spot project reveal" data-cat="bi data" style="--pc: var(--gold)">
         <div class="project-top"><h3>Sales Analytics Pipeline</h3></div>
         <p>Multi-source ingestion (ERP, CRM, FX API) through a medallion lakehouse into Power BI dashboards. Dirty records are quarantined, not silently dropped.</p>
-        <ul><li>Kimball star schema: fact_sales + 3 dimensions, FX-to-EUR conversion</li><li>pytest + CI smoke run on every push</li><li>Synthetic sample of 5,000 orders, 500 customers and 120 products; runs locally in minutes</li></ul>
+        <p class="usecase"><b>Use case</b>For teams whose sales data sits in separate ERP, CRM and currency sources and needs one reliable reporting layer.</p>
+        <ul><li>Kimball star schema: fact_sales + 3 dimensions, FX-to-EUR conversion</li><li class="metric"><b>5 unit tests</b> on the cleaning rules, plus a CI smoke run on every push</li><li>Synthetic sample of 5,000 orders, 500 customers and 120 products; runs locally in minutes</li></ul>
         <div class="tags"><span class="tag">PySpark</span><span class="tag">Delta Lake</span><span class="tag">Power BI</span><span class="tag">Azure</span><span class="tag">Databricks</span></div>
         <a class="gh" href="https://github.com/xdt-ai/sales-analytics-pipeline" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="ico"><use href="#i-gh"/></svg>xdt-ai/sales-analytics-pipeline<svg aria-hidden="true" focusable="false" class="ico ext"><use href="#i-ext"/></svg></a>
       </article>
@@ -562,14 +583,16 @@ rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
       <article class="card spot project reveal d1" data-cat="ai" style="--pc: var(--blue)">
         <div class="project-top"><h3>AI-Powered BI Assistant</h3></div>
         <p>Natural language querying over structured data, built as a RAG pipeline.</p>
-        <ul><li>86 pytest integration tests</li><li>Handles complex JOINs and aggregations</li><li>CI/CD with GitHub Actions</li><li>Read-only SQL guard, row cap and one self-repair retry when a query fails</li></ul>
+        <p class="usecase"><b>Use case</b>For business users who need answers from a database without writing SQL.</p>
+        <ul><li class="metric"><b>165 tests</b> (86 integration), all passing</li><li>Handles complex JOINs and aggregations</li><li>CI/CD with GitHub Actions</li><li>Read-only SQL guard, row cap and one self-repair retry when a query fails</li></ul>
         <div class="tags"><span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">Claude</span><span class="tag">FastAPI</span><span class="tag">ChromaDB</span></div>
         <a class="gh" href="https://github.com/xdt-ai/bi-assistant" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="ico"><use href="#i-gh"/></svg>xdt-ai/bi-assistant<svg aria-hidden="true" focusable="false" class="ico ext"><use href="#i-ext"/></svg></a>
       </article>
 
       <article class="card spot project reveal" data-cat="ai cloud" style="--pc: var(--blue)">
-        <div class="project-top"><h3>Document Intelligence</h3></div>
-        <p>AWS Textract handles OCR and layout extraction; Claude structures and validates the output. Reads PDF, PNG and JPG, with configurable extraction schemas per document type and per-field confidence scores.</p>
+        <div class="project-top"><h3>Document Intelligence</h3><span class="badge">In development</span></div>
+        <p>Early-stage project: AWS Textract for OCR and layout extraction, with Claude structuring and validating the output. Planned: PDF, PNG and JPG input, configurable extraction schemas per document type and per-field confidence scores.</p>
+        <p class="usecase"><b>Use case</b>Aimed at teams that need structured fields out of scanned documents.</p>
         <div class="tags"><span class="tag">Claude</span><span class="tag">AWS Textract</span><span class="tag">Python</span></div>
         <a class="gh" href="https://github.com/xdt-ai/document-intelligence" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="ico"><use href="#i-gh"/></svg>xdt-ai/document-intelligence<svg aria-hidden="true" focusable="false" class="ico ext"><use href="#i-ext"/></svg></a>
       </article>
@@ -577,7 +600,8 @@ rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
       <article class="card spot project reveal d1" data-cat="ai" style="--pc: var(--blue)">
         <div class="project-top"><h3>HR RAG Assistant</h3></div>
         <p>Multi-turn conversational assistant over HR policy documents, with session memory and automatic re-indexing when documents change.</p>
-        <ul><li>Dockerized, with a GitHub Actions CI/CD pipeline</li><li>Re-embeds only the policy files that changed; answers cite their source policy</li></ul>
+        <p class="usecase"><b>Use case</b>For employees who need quick answers from HR policies, with the source policy cited.</p>
+        <ul><li class="metric"><b>27 tests</b> across API, indexing, sessions and config</li><li>Dockerized, with a GitHub Actions CI/CD pipeline</li><li>Re-embeds only the policy files that changed; answers cite their source policy</li></ul>
         <div class="tags"><span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Claude</span><span class="tag">FastAPI</span><span class="tag">Docker</span></div>
         <a class="gh" href="https://github.com/xdt-ai/hr-rag-assistant" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="ico"><use href="#i-gh"/></svg>xdt-ai/hr-rag-assistant<svg aria-hidden="true" focusable="false" class="ico ext"><use href="#i-ext"/></svg></a>
       </article>
@@ -606,9 +630,9 @@ rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
     <h2 class="reveal d1">Credentials <span class="dim">&amp; training.</span></h2>
     <div class="creds" style="margin-top:2rem">
       <div class="card cred reveal d1"><span class="cred-k">2026</span><b>Data Engineer Fundamentals</b><small>Databricks Academy</small></div>
-      <div class="card cred reveal d2"><span class="cred-k">Microsoft Learn</span><b>116+ badges</b><small>Learning paths and modules completed</small></div>
+      <div class="card cred reveal d2"><span class="cred-k">2025</span><b>LangChain &amp; CrewAI</b><small>DeepLearning.AI</small></div>
       <div class="card cred reveal d3"><span class="cred-k">2024</span><b>Machine Learning Specialization</b><small>Stanford Online &middot; DeepLearning.AI</small></div>
-      <div class="card cred reveal d4"><span class="cred-k">2025</span><b>LangChain &amp; CrewAI</b><small>DeepLearning.AI</small></div>
+      <div class="card cred reveal d4"><span class="cred-k">Microsoft Learn</span><b>116+ badges</b><small>Learning paths and modules completed</small></div>
     </div>
   </section>
 
@@ -769,6 +793,19 @@ function copyEmail(btn) {
 document.querySelectorAll('[data-copy-email]').forEach(function (b) {
   b.addEventListener('click', function () { copyEmail(b); });
 });
+(function () {
+  var nav = document.querySelector('nav'); if (!nav) return;
+  var mq = window.matchMedia('(max-width: 640px)'), last = window.pageYOffset, ticking = false;
+  function update() {
+    var y = window.pageYOffset, d = y - last;
+    if (!mq.matches || y < 120 || d < -6 || nav.contains(document.activeElement)) nav.classList.remove('nav-hide');
+    else if (d > 8) nav.classList.add('nav-hide');
+    if (Math.abs(d) > 6) last = y;
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  nav.addEventListener('focusin', function () { nav.classList.remove('nav-hide'); });
+})();
 </script>
 </body>
 </html>
