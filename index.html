@@ -537,8 +537,8 @@ rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
       <div class="card spot focus reveal d1">
         <div class="focus-top"><span class="focus-num">01</span><span class="badge">Hands-on</span></div>
         <h3>Databricks</h3>
-        <p class="focus-do">Delta Lake and PySpark pipelines (see Sales Analytics), plus Unity Catalog and Workflows from Databricks Academy.</p>
-        <p class="focus-tech">Delta Lake &middot; Unity Catalog &middot; Workflows</p>
+        <p class="focus-do">Delta Lake and PySpark pipelines, Unity Catalog and Asset Bundles (see Sales Analytics and Telco Fraud), plus Databricks Academy training.</p>
+        <p class="focus-tech">Delta Lake &middot; Unity Catalog &middot; MLflow &middot; Genie</p>
       </div>
       <div class="card spot focus reveal d2">
         <div class="focus-top"><span class="focus-num">02</span><span class="badge badge-quiet">Certification track</span></div>
@@ -588,6 +588,15 @@ rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
         <ul><li class="metric"><b>165 tests</b> (86 integration), all passing</li><li>Join expansion pulls in foreign-key targets, so multi-table JOINs stay answerable</li><li>CI on GitHub Actions across Python 3.10, 3.11 and 3.12</li><li>Read-only SQL guard, row cap and one self-repair retry when a query fails</li></ul>
         <div class="tags"><span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">Claude</span><span class="tag">FastAPI</span><span class="tag">ChromaDB</span></div>
         <a class="gh" href="https://github.com/xdt-ai/bi-assistant" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="ico"><use href="#i-gh"/></svg>xdt-ai/bi-assistant<svg aria-hidden="true" focusable="false" class="ico ext"><use href="#i-ext"/></svg></a>
+      </article>
+
+      <article class="card spot project reveal d1" data-cat="data ai" style="--pc: var(--orange)">
+        <div class="project-top"><h3>Telco Fraud Detection on Databricks</h3></div>
+        <p>End-to-end fraud detection: a medallion pipeline, a rule-based risk engine plus an ML layer, a case queue, and an analyst app with an AI investigation agent and a Genie space. Built from scratch following a Databricks reference pattern.</p>
+        <p class="usecase"><b>Use case</b>For telco and fintech teams that need to score transactions and route the suspicious ones to analysts.</p>
+        <ul><li class="metric"><b>7 rules + a gradient-boosted model</b> score every transaction: auto-approve, review or auto-block</li><li>Packaged as a Databricks Asset Bundle: a 7-task job plus a Streamlit app, with MLflow and Unity Catalog</li><li>Synthetic data (5,000 subscribers, about 450k call records); real labels would be noisier</li></ul>
+        <div class="tags"><span class="tag">PySpark</span><span class="tag">Databricks</span><span class="tag">Delta Lake</span><span class="tag">MLflow</span><span class="tag">Genie</span></div>
+        <a class="gh" href="https://github.com/xdt-ai/telco-fraud" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="ico"><use href="#i-gh"/></svg>xdt-ai/telco-fraud<svg aria-hidden="true" focusable="false" class="ico ext"><use href="#i-ext"/></svg></a>
       </article>
 
       <!-- PARKED: Document Intelligence. Hidden until the repo has a working first version.
