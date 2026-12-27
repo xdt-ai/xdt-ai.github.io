@@ -376,7 +376,7 @@
       nav { flex-wrap: wrap; justify-content: center; border-radius: 24px; padding: .5rem .6rem .45rem; row-gap: .1rem; }
       .nav-links { flex: 1 1 100%; flex-wrap: wrap; gap: .15rem 0; overflow: visible; justify-content: space-between; }
       .nav-links a:first-child { margin-left: 0; }
-      .nav-links a { font-size: 10px; padding: .7rem .3rem; letter-spacing: 0; }
+      .nav-links a { font-size: 10.5px; padding: .7rem .5rem; letter-spacing: 0; }
       .hero-actions .btn { flex: 1 1 100%; }
       .contact { padding: 3rem 1.25rem; border-radius: 22px; }
       .to-top { display: none; }
@@ -429,7 +429,6 @@
     <a href="#about">About</a>
     <a href="#focus">Focus</a>
     <a href="#projects">Projects</a>
-    <a href="#credentials">Credentials</a>
     <a href="#stack">Stack</a>
     <a class="nav-contact" href="#contact">Contact</a>
   </div>
@@ -782,6 +781,7 @@ rejected.write.<span class="f">mode</span>(<span class="s">"append"</span>) \
     toTop.classList.toggle('visible', y > 700);
     var cur = '', off = window.innerHeight * 0.4;
     secs.forEach(function (s) { if (y >= s.getBoundingClientRect().top + y - off) cur = s.id; });
+    if (cur === 'credentials') cur = '';
     links.forEach(function (a) {
       var on = a.getAttribute('href') === '#' + cur && a.offsetParent !== null;
       a.classList.toggle('active', on);
